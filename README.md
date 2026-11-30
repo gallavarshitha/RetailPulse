@@ -164,7 +164,7 @@ Recommendations should be validated against the generated analysis before being 
 ## Author
 
 Galla Varshitha 
-Data Analytics Portfolio Project
+-Data Analytics Portfolio Project
 
 ---
 
