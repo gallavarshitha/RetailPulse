@@ -1,0 +1,33 @@
+Rows: 1200
+Total sales: 636465.72
+Total profit: 197780.04
+Profit margin: 31.07 %
+Avg sales per line: 530.39
+
+Top products:
+        Product      Sales    Profit
+7       Laptop  218815.62  67283.10
+10       Phone  161961.92  50727.96
+3         Desk   78855.59  24416.33
+2        Chair   46743.27  14542.63
+11       Watch   40577.88  12848.74
+4   Headphones   21831.77   6848.04
+6         Lamp   19991.03   6143.84
+0     Backpack   19767.70   6235.45
+5     Keyboard   13652.20   4241.36
+1       Bottle    7007.55   2226.92
+
+Category performance:
+           Category      Sales     Profit
+1      Electronics  416261.51  129100.46
+2        Furniture  145589.89   45102.80
+0      Accessories   67353.13   21311.11
+3  Office Supplies    7261.19    2265.67
+
+Regional performance:
+     Region      Sales    Profit
+2    North  140545.36  44773.15
+3    South  136016.72  42739.92
+1     East  124277.71  38527.85
+0  Central  127225.73  38089.99
+4     West  108400.20  33649.13

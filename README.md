@@ -1,0 +1,1 @@
+# E-Commerce Sales Analytics Project\nSynthetic 1,200-record dataset, 2024-2025. Tools: Python (Pandas/Matplotlib), SQL, Power BI. Install: `pip install -r requirements.txt`; run `python analysis.py` from this directory. Generated CSV summaries and charts are in outputs/. Dataset is synthetic for practice.
