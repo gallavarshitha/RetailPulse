@@ -163,7 +163,7 @@ Recommendations should be validated against the generated analysis before being 
 
 ## Author
 
-**Your Name**  
+Galla Varshitha 
 Data Analytics Portfolio Project
 
 ---
